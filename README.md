@@ -1,6 +1,6 @@
 # Data Quality Orchestration — NYC Taxi ETL with Prefect
 
-[![CI](https://github.com/auzzybuilds/data-quality-orchestration/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/auzzybuilds/data-quality-orchestration/actions/workflows/ci.yml)
+[![CI](https://github.com/verkstaddev/data-quality-orchestration/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/verkstaddev/data-quality-orchestration/actions/workflows/ci.yml)
 
 A Prefect 3 pipeline that downloads real NYC TLC yellow taxi trip data, validates it with data-quality gates, builds a daily summary, validates the output again, and fails the run with a logged alert when the data is bad.
 
